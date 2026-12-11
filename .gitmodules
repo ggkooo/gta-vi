@@ -1,0 +1,8 @@
+[submodule "b-gta-vi"]
+	path = b-gta-vi
+	url = git@github.com:ggkooo/b-gta-vi.git
+	branch = master
+[submodule "f-gta-vi"]
+	path = f-gta-vi
+	url = git@github.com:ggkooo/f-gta-vi.git
+	branch = master
