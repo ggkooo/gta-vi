@@ -15,7 +15,7 @@
 
 ## Overview
 
-GTA VI Fan Hub is a non-commercial academic project: a fan site with the official trailer (embedded from YouTube), an overview of the game's world, original wallpapers to download and links to the official stores. This repository doesn't hold any code of its own: it pins each project as a Git submodule, so the whole platform can be cloned, browsed and kept in sync from a single place.
+GTA VI Fan Hub is a non-commercial academic project: a fan site with the official trailer (embedded from YouTube), an overview of the game's world, and original wallpapers to download. This repository doesn't hold any code of its own: it pins each project as a Git submodule, so the whole platform can be cloned, browsed and kept in sync from a single place.
 
 > **Unofficial fan project.** Not affiliated with, endorsed or sponsored by Rockstar Games or Take-Two Interactive. Grand Theft Auto and related marks belong to their owners. No game files, videos, logos or official artwork are hosted by these projects.
 
